@@ -1,0 +1,48 @@
+<html>
+    <head>
+        <title>LOGIN</title>
+        <link rel="stylesheet" href="style.css">
+        
+        
+    </head>
+    <body>
+        <header class="header">
+            <h1>MEIPORUL SOFTWARE COMPANY</h1>
+        </header>
+        <form class="login-page" >
+            
+            <p>LOGIN</p>
+            <input type="text" id="user" placeholder="Username"><br><br>
+            <input type="password" id="pword" placeholder="Password"><br><br>
+            <button type="submit" onclick="validate()" >login</button>
+            <button type="button" onclick="fpword()" >Forget Password</button>
+
+        </form>
+        <script>
+            
+            function validate(){
+                let username=document.getElementById("user").value;
+let userregex=/^[a-zA-Z0-9]+$/;
+if(username===""){
+    alert("enter username");
+    return false;
+}
+
+let password=document.getElementById("pword").value;
+let passwordregex=/^[a-zA-Z0-9]+$/;
+if(password===""){
+    alert("enter password");
+    return false;
+}
+if(!userregex.test(username)){
+    alert("Special character not allowed");
+}
+alert("login sucessfull")
+window.open("loginpge1.html","_blank");
+
+               // alert("button clicked");
+            }
+        </script>
+
+         </body>
+         </html>

@@ -1,0 +1,32 @@
+body{
+    margin:0;
+    height:100vh;
+    background-color:white;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    
+}
+
+.login-page{
+    
+    width: 350px;
+    height: 250px;
+    background-color: blue;
+    padding: 35px,20px;
+    text-align: center;
+    border-radius: 10px;
+     
+    
+    
+}
+
+.header{
+
+    display:flex;
+    justify-content:center;
+    text-align:center;
+    padding: 20px;
+    margin-top: 10px;
+    margin-inline-start: 10px;
+}
